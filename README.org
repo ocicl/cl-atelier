@@ -4,7 +4,7 @@ An atelier for Common Lisp developers
 
 |---------+----------------------------------------------------|
 | source  | git:https://github.com/melusina-org/cl-atelier.git |
-| commit  | d48430b                                            |
+| commit  | 7709d7a                                            |
 | systems | org.melusina.atelier                               |
 |---------+----------------------------------------------------|
   
